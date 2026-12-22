@@ -62,6 +62,7 @@ const navItems: NavItem[] = [
   { label: 'Services', href: '/services' },
   { label: 'Apply', href: '/apply' },
   { label: 'Track Status', href: '/track' },
+  { label: 'Calculator', href: '/calculator' },
 ];
 
 function getInitials(name: string): string {
