@@ -59,8 +59,6 @@ function parseStoredHistory(raw: string | null): HistoryEntry[] | null {
   }
 }
 
-const digitKeys = ['7', '8', '9'];
-
 const keyRows: Array<Array<{ label: string; action: CalculatorAction; variant?: KeyButtonProps['variant']; ariaLabel?: string }>> = [
   [
     { label: '7', action: { type: 'digit', digit: '7' } },
